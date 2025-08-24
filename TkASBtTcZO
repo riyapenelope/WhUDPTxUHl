@@ -1,0 +1,19 @@
+```python
+import random
+
+class Animal:
+    def __init__(self, name, species):
+        self.name = name
+        self.species = species
+
+    def make_sound(self):
+        print("The {} {} makes a sound".format(self.species, self.name))
+
+animals = []
+animals.append(Animal("Dog", "Mammal"))
+animals.append(Animal("Cat", "Mammal"))
+animals.append(Animal("Parrot", "Bird"))
+
+for animal in animals:
+    animal.make_sound()
+```
